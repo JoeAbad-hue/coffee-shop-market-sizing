@@ -1,0 +1,82 @@
+{
+  "counties": 900,
+  "eligible": 524,
+  "shortlist_size": 15,
+  "benchmark_rank_corr": 0.9969339033170868,
+  "base_rate_true_room": 0.30916030534351147,
+  "shortlist_precision_vs_truth": 1.0,
+  "naive_per_capita_precision": 0.9333333333333333,
+  "top": [
+    {
+      "fips": "91220",
+      "county": "Fallowmont County",
+      "state": "ST-J",
+      "population": 264297,
+      "median_hh_income": 60900.0,
+      "coffee_shops": 21,
+      "capacity_p50": 44.19,
+      "headroom_p10": 10.37,
+      "headroom_p50": 23.19,
+      "headroom_p90": 41.4,
+      "p_room_for_one": 0.99,
+      "benchmark_shops": 56.79
+    },
+    {
+      "fips": "94289",
+      "county": "Redfield County",
+      "state": "ST-A",
+      "population": 138366,
+      "median_hh_income": 56500.0,
+      "coffee_shops": 9,
+      "capacity_p50": 24.06,
+      "headroom_p10": 8.2,
+      "headroom_p50": 15.06,
+      "headroom_p90": 24.79,
+      "p_room_for_one": 1.0,
+      "benchmark_shops": 28.26
+    },
+    {
+      "fips": "96289",
+      "county": "Yarrowhaven County",
+      "state": "ST-A",
+      "population": 142714,
+      "median_hh_income": 42100.0,
+      "coffee_shops": 14,
+      "capacity_p50": 25.87,
+      "headroom_p10": 4.17,
+      "headroom_p50": 11.87,
+      "headroom_p90": 22.98,
+      "p_room_for_one": 0.97,
+      "benchmark_shops": 29.52
+    },
+    {
+      "fips": "93013",
+      "county": "Junipercrest County",
+      "state": "ST-C",
+      "population": 47158,
+      "median_hh_income": 65200.0,
+      "coffee_shops": 3,
+      "capacity_p50": 9.23,
+      "headroom_p10": 3.61,
+      "headroom_p50": 6.23,
+      "headroom_p90": 9.98,
+      "p_room_for_one": 1.0,
+      "benchmark_shops": 10.15
+    },
+    {
+      "fips": "92271",
+      "county": "Juniperbrook County",
+      "state": "ST-F",
+      "population": 236073,
+      "median_hh_income": 76100.0,
+      "coffee_shops": 38,
+      "capacity_p50": 58.25,
+      "headroom_p10": 3.39,
+      "headroom_p50": 20.25,
+      "headroom_p90": 44.39,
+      "p_room_for_one": 0.93,
+      "benchmark_shops": 71.37
+    }
+  ],
+  "tornado_top_driver": "cups_per_adult_week"
+}
